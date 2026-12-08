@@ -4,15 +4,15 @@
     "selectorVersion": "ot-relevance/v2.1",
     "acquisitionVersion": "cisa-ics-csaf/v1.1",
     "presentationVersion": "watch-ui/v1.1",
-    "generatedAt": "2026-12-08T02:59:55Z",
-    "dataAsOf": "2026-12-08T02:59:55Z",
+    "generatedAt": "2026-12-08T19:33:36Z",
+    "dataAsOf": "2026-12-08T19:33:36Z",
     "health": "HEALTHY",
     "sources": {
       "curated": {
         "status": "healthy",
         "mode": "local-registry",
-        "checkedAt": "2026-12-08T02:59:55Z",
-        "lastSuccess": "2026-12-08T02:59:55Z",
+        "checkedAt": "2026-12-08T19:33:36Z",
+        "lastSuccess": "2026-12-08T19:33:36Z",
         "recordCount": 6,
         "error": "",
         "note": "Local curated registry loaded; individual records retain their own source dates"
@@ -20,19 +20,19 @@
       "cisaIcs": {
         "status": "healthy",
         "mode": "live-acquisition",
-        "checkedAt": "2026-12-08T02:59:55Z",
-        "lastSuccess": "2026-12-08T02:59:55Z",
+        "checkedAt": "2026-12-08T19:33:36Z",
+        "lastSuccess": "2026-12-08T19:33:36Z",
         "recordCount": 50,
         "error": "",
         "note": "CISA official OT TLP:WHITE CSAF ROLIE feed (cisagov/CSAF)",
-        "feedUpdated": "2026-12-01T15:57:07.822814Z",
-        "snapshotSha256": "474b05d960e106162325b1cbbfc141b98de9eaae8575bb672b5b2ac568b431f1"
+        "feedUpdated": "2026-12-08T17:17:34.374230Z",
+        "snapshotSha256": "40921f8bc387fb81d9cf2584b6bce6c20cd7f372922056574a20b78a038c912d"
       },
       "cisaKev": {
         "status": "healthy",
         "mode": "live-acquisition",
-        "checkedAt": "2026-12-08T02:59:55Z",
-        "lastSuccess": "2026-12-08T02:59:55Z",
+        "checkedAt": "2026-12-08T19:33:36Z",
+        "lastSuccess": "2026-12-08T19:33:36Z",
         "recordCount": 10,
         "error": "",
         "note": "Token-aware OT selector v2.1; ICS-linked CVEs labeled explicitly"
@@ -40,9 +40,9 @@
       "firstEpss": {
         "status": "healthy",
         "mode": "enrichment",
-        "checkedAt": "2026-12-08T02:59:55Z",
-        "lastSuccess": "2026-12-08T02:59:55Z",
-        "recordCount": 646,
+        "checkedAt": "2026-12-08T19:33:36Z",
+        "lastSuccess": "2026-12-08T19:33:36Z",
+        "recordCount": 140,
         "error": "",
         "note": ""
       }
@@ -52,6 +52,675 @@
     "commercialEmail": "contact@tidecairn.com"
   },
   "signals": [
+    {
+      "id": "ICSA-26-342-02",
+      "origin": "CISA-ICS",
+      "kind": "CISA ICS advisory",
+      "date": "2026-12-08",
+      "title": "CISA Malcolm",
+      "summary": "Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts.",
+      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+      "sourceName": "CISA ICS Advisory",
+      "tags": [
+        "CISA ICS",
+        "CSAF"
+      ],
+      "products": [
+        {
+          "vendor": "CISA",
+          "product": "Malcolm"
+        }
+      ],
+      "cves": [
+        "CVE-2026-117672",
+        "CVE-2026-129519",
+        "CVE-2026-130431",
+        "CVE-2026-131908",
+        "CVE-2026-133559",
+        "CVE-2026-133567",
+        "CVE-2026-134586",
+        "CVE-2026-134901",
+        "CVE-2026-140180",
+        "CVE-2026-140264"
+      ],
+      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
+      "cvss": 9.3
+    },
+    {
+      "id": "ICSA-26-342-01",
+      "origin": "CISA-ICS",
+      "kind": "CISA ICS advisory",
+      "date": "2026-12-08",
+      "title": "CEFALY Connected",
+      "summary": "Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device.",
+      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+      "sourceName": "CISA ICS Advisory",
+      "tags": [
+        "CISA ICS",
+        "CSAF"
+      ],
+      "products": [
+        {
+          "vendor": "CEFALY",
+          "product": "Connected"
+        }
+      ],
+      "cves": [
+        "CVE-2026-3414"
+      ],
+      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
+      "cvss": 8.1
+    },
+    {
+      "id": "ICSA-26-342-09",
+      "origin": "CISA-ICS",
+      "kind": "CISA ICS advisory",
+      "date": "2026-11-27",
+      "title": "Siemens Mendix Runtime",
+      "summary": "The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends mitigations for products where fixes are not or not yet available.",
+      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+      "sourceName": "CISA ICS Advisory",
+      "tags": [
+        "CISA ICS",
+        "CSAF"
+      ],
+      "products": [
+        {
+          "vendor": "Siemens",
+          "product": "Mendix Runtime V10"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Mendix Runtime V11"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Mendix Runtime V11.12"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Mendix Runtime V11.6"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Mendix Runtime V9"
+        }
+      ],
+      "cves": [
+        "CVE-2026-135278"
+      ],
+      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
+      "cvss": 5.4,
+      "updated": "2026-12-08",
+      "epss": 0.00359,
+      "epssPercentile": 0.31651
+    },
+    {
+      "id": "ICSA-26-342-08",
+      "origin": "CISA-ICS",
+      "kind": "CISA ICS advisory",
+      "date": "2026-11-27",
+      "title": "Siemens Mendix OIDC Provider",
+      "summary": "Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+      "sourceName": "CISA ICS Advisory",
+      "tags": [
+        "CISA ICS",
+        "CSAF"
+      ],
+      "products": [
+        {
+          "vendor": "Siemens",
+          "product": "Mendix OIDC Provider (Mendix 10 compatible)"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Mendix OIDC Provider (Mendix 11 compatible)"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Mendix OIDC Provider (Mendix 9 compatible)"
+        }
+      ],
+      "cves": [
+        "CVE-2026-124981"
+      ],
+      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
+      "cvss": 8.7,
+      "updated": "2026-12-08",
+      "epss": 0.00385,
+      "epssPercentile": 0.34703
+    },
+    {
+      "id": "ICSA-26-342-04",
+      "origin": "CISA-ICS",
+      "kind": "CISA ICS advisory",
+      "date": "2026-11-24",
+      "title": "Schneider Electric Oracle Java SE and OpenJDK",
+      "summary": "Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating systems and environments. Our cybersecurity team is actively investigating the impact of the vulnerabilities on Schneider Electric products and will regularly update this document as information becomes available, and until further notice.",
+      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+      "sourceName": "CISA ICS Advisory",
+      "tags": [
+        "CISA ICS",
+        "CSAF"
+      ],
+      "products": [
+        {
+          "vendor": "Schneider Electric",
+          "product": "Energy Management System Plus"
+        },
+        {
+          "vendor": "Schneider Electric",
+          "product": "EcoStruxure Energy Operation"
+        },
+        {
+          "vendor": "Schneider Electric",
+          "product": "PowerChute Network Shutdown"
+        },
+        {
+          "vendor": "Schneider Electric",
+          "product": "PowerChute Serial Shutdown"
+        },
+        {
+          "vendor": "Schneider Electric",
+          "product": "PowerChute Network Advanced"
+        },
+        {
+          "vendor": "Schneider Electric",
+          "product": "EcoStruxure™ IT Data Center Expert"
+        },
+        {
+          "vendor": "Schneider Electric",
+          "product": "Enterprise server AP9475"
+        },
+        {
+          "vendor": "Schneider Electric",
+          "product": "DCE Virtual Appliance"
+        }
+      ],
+      "cves": [
+        "CVE-2026-114938"
+      ],
+      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
+      "cvss": 8.1,
+      "updated": "2026-12-08",
+      "epss": 0.72539,
+      "epssPercentile": 0.99453
+    },
+    {
+      "id": "ICSA-26-342-03",
+      "origin": "CISA-ICS",
+      "kind": "CISA ICS advisory",
+      "date": "2026-11-24",
+      "title": "Hitachi Energy RTU500 series CMU",
+      "summary": "Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for information about the mitigation/remediation.",
+      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+      "sourceName": "CISA ICS Advisory",
+      "tags": [
+        "CISA ICS",
+        "CSAF"
+      ],
+      "products": [
+        {
+          "vendor": "Hitachi Energy",
+          "product": "RTU500 series CMU Firmware"
+        }
+      ],
+      "cves": [
+        "CVE-2026-102633",
+        "CVE-2026-10765",
+        "CVE-2026-113351",
+        "CVE-2026-115506",
+        "CVE-2026-117610",
+        "CVE-2026-118370",
+        "CVE-2026-124754",
+        "CVE-2026-13137",
+        "CVE-2026-14569",
+        "CVE-2026-41080",
+        "CVE-2026-45186",
+        "CVE-2026-66046",
+        "CVE-2026-72522",
+        "CVE-2026-77214",
+        "CVE-2026-86138",
+        "CVE-2026-86139",
+        "CVE-2026-86143"
+      ],
+      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
+      "cvss": 8.2,
+      "updated": "2026-12-08",
+      "epss": 0.00993,
+      "epssPercentile": 0.63855
+    },
+    {
+      "id": "ICSA-26-342-06",
+      "origin": "CISA-ICS",
+      "kind": "CISA ICS advisory",
+      "date": "2026-11-20",
+      "title": "Siemens Industrial Edge",
+      "summary": "Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available.",
+      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+      "sourceName": "CISA ICS Advisory",
+      "tags": [
+        "CISA ICS",
+        "CSAF"
+      ],
+      "products": [
+        {
+          "vendor": "Siemens",
+          "product": "Industrial Edge Cloud Device (IECD)"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Industrial Edge Device Kit - arm64"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Industrial Edge Device Kit - x86-64"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Industrial Edge Hub"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Industrial Edge Management Cloud"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Industrial Edge Management Pro V1"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Industrial Edge Management Pro V2"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Industrial Edge Management Virtual"
+        }
+      ],
+      "cves": [
+        "CVE-2026-113425",
+        "CVE-2026-121810",
+        "CVE-2026-123007",
+        "CVE-2026-123633",
+        "CVE-2026-123634"
+      ],
+      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
+      "cvss": 8.1,
+      "updated": "2026-12-08",
+      "epss": 0.45977,
+      "epssPercentile": 0.98841
+    },
+    {
+      "id": "ICSA-26-342-05",
+      "origin": "CISA-ICS",
+      "kind": "CISA ICS advisory",
+      "date": "2026-11-19",
+      "title": "Siemens Desigo CC, Siveillance Control",
+      "summary": "On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and potentially execute arbitrary code.",
+      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+      "sourceName": "CISA ICS Advisory",
+      "tags": [
+        "CISA ICS",
+        "CSAF"
+      ],
+      "products": [
+        {
+          "vendor": "Siemens",
+          "product": "Desigo CC Advanced Reporting V8"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Desigo CC Advanced Reporting V9"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Siveillance Control"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Siveillance Control Pro"
+        }
+      ],
+      "cves": [
+        "CVE-2026-114938"
+      ],
+      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
+      "cvss": 8.1,
+      "updated": "2026-12-08",
+      "epss": 0.72539,
+      "epssPercentile": 0.99453
+    },
+    {
+      "id": "ICSA-26-342-07",
+      "origin": "CISA-ICS",
+      "kind": "CISA ICS advisory",
+      "date": "2026-11-18",
+      "title": "Siemens Industrial Edge Management Pro/Virtual",
+      "summary": "Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following conditions must be met: - An affected JVM. Including Java runtimes bundled inside products.",
+      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+      "sourceName": "CISA ICS Advisory",
+      "tags": [
+        "CISA ICS",
+        "CSAF"
+      ],
+      "products": [
+        {
+          "vendor": "Siemens",
+          "product": "Industrial Edge Device Kit"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Industrial Edge Management Cloud"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Industrial Edge Management Pro V1"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Industrial Edge Management Pro V2"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Industrial Edge Management Virtual"
+        }
+      ],
+      "cves": [
+        "CVE-2026-114938"
+      ],
+      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
+      "cvss": 8.1,
+      "updated": "2026-12-08",
+      "epss": 0.72539,
+      "epssPercentile": 0.99453
+    },
+    {
+      "id": "ICSA-26-321-03",
+      "origin": "CISA-ICS",
+      "kind": "CISA ICS advisory",
+      "date": "2026-11-10",
+      "title": "Siemens Industrial Automation Software Products",
+      "summary": "On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens products.",
+      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
+      "sourceName": "CISA ICS Advisory",
+      "tags": [
+        "CISA ICS",
+        "CSAF"
+      ],
+      "products": [
+        {
+          "vendor": "Siemens",
+          "product": "COMOS Walkinside"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "gDAP (gPROMS Digital Application Platform)"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "INTRALOG WMS Kronos"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Project Server Web Administration Tool"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "SCALANCE LPE9403 (6GK5998-3GS00-2AC2)"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "SCALANCE LPE9413 (6GK5998-3GS01-2AC2)"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "SCALANCE LPE9423"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "SCALANCE LPE9433 (6GK5998-3GS11-2AC2)"
+        }
+      ],
+      "cves": [
+        "CVE-2026-111497"
+      ],
+      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
+      "cvss": 9.8,
+      "updated": "2026-12-08",
+      "epss": 0.99998,
+      "epssPercentile": 0.9999
+    },
+    {
+      "id": "ICSA-26-316-04",
+      "origin": "CISA-ICS",
+      "kind": "CISA ICS advisory",
+      "date": "2026-10-30",
+      "title": "Siemens RUGGEDCOM APE1808",
+      "summary": "Palo Alto Networks has published [1] information on a vulnerability in PAN-OS related to the Brotli vulnerability. This advisory lists the related Siemens Industrial products affected by this vulnerability. Customers are advised to consult and implement the workarounds provided in Palo Alto Networks' upstream security notifications. [1] https://security.paloaltonetworks.com/CVE-2026-111497",
+      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-04",
+      "sourceName": "CISA ICS Advisory",
+      "tags": [
+        "CISA ICS",
+        "CSAF"
+      ],
+      "products": [
+        {
+          "vendor": "Siemens",
+          "product": "Palo Alto Networks PAN-OS VM-Series"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "RUGGEDCOM APE1808"
+        }
+      ],
+      "cves": [
+        "CVE-2026-111497"
+      ],
+      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
+      "cvss": 9.8,
+      "updated": "2026-12-08",
+      "epss": 0.99998,
+      "epssPercentile": 0.9999
+    },
+    {
+      "id": "ICSA-26-316-03",
+      "origin": "CISA-ICS",
+      "kind": "CISA ICS advisory",
+      "date": "2026-10-30",
+      "title": "Siemens Industrial Edge Management",
+      "summary": "Siemens is currently assessing the impact of Node2Shell (CVE-2026-111497) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup: - No Management Applications installed: No action is required. Although the affected Brotli library is included in the IEM software stack, the affected functionality is not used or exposed. The same applies to IEDK. - Management Applications installed: Follow the specific mitigations until a fix is available.",
+      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-03",
+      "sourceName": "CISA ICS Advisory",
+      "tags": [
+        "CISA ICS",
+        "CSAF"
+      ],
+      "products": [
+        {
+          "vendor": "Siemens",
+          "product": "Cloud Connector Configurator"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Common Configurator (CC on IEM)"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Common Configurator on Device (CC on Edge)"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Data Flow Monitoring"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Databus Configurator"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "DataXess Configurator"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Edge OPC UA Server Configurator"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Flow Creator Configurator"
+        }
+      ],
+      "cves": [
+        "CVE-2026-111497"
+      ],
+      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
+      "cvss": 9.8,
+      "updated": "2026-12-08",
+      "epss": 0.99998,
+      "epssPercentile": 0.9999
+    },
+    {
+      "id": "ICSA-26-316-02",
+      "origin": "CISA-ICS",
+      "kind": "CISA ICS advisory",
+      "date": "2026-10-30",
+      "title": "Siemens Desigo, Gridscale",
+      "summary": "On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens software products.",
+      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-02",
+      "sourceName": "CISA ICS Advisory",
+      "tags": [
+        "CISA ICS",
+        "CSAF"
+      ],
+      "products": [
+        {
+          "vendor": "Siemens",
+          "product": "blueplanet 100 NX3 M8"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "blueplanet 125 NX3 M10"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "blueplanet 87.0 TL3 – 165 TL3 (GEN1 / GEN2)"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "blueplanet gridsave 100 – 165 TL3 (HV)"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "blueplanet gridsave 92 – 137 TL3 (GEN1 / GEN2)"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Desigo CC family V8"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Desigo CC family V9"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Gridscale X DSA"
+        }
+      ],
+      "cves": [
+        "CVE-2026-111497"
+      ],
+      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
+      "cvss": 9.8,
+      "updated": "2026-12-08",
+      "epss": 0.99998,
+      "epssPercentile": 0.9999
+    },
+    {
+      "id": "ICSA-26-316-01",
+      "origin": "CISA-ICS",
+      "kind": "CISA ICS advisory",
+      "date": "2026-10-26",
+      "title": "Siemens Building Automation and Energy Products",
+      "summary": "On October 21, 2026, the PHP project and security researchers disclosed two critical, unauthenticated remote code execution vulnerabilities in the core PHP language runtime known as \"php2shell\" (tracked as CVE-2026-109618 and CVE-2026-109619). This advisory covers the status of impact of various Siemens software products. As a general security measure, Siemens strongly recommends to protect network access to devices with appropriate mechanisms.",
+      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-01",
+      "sourceName": "CISA ICS Advisory",
+      "tags": [
+        "CISA ICS",
+        "CSAF"
+      ],
+      "products": [
+        {
+          "vendor": "Siemens",
+          "product": "AMIS TS"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "blueplanet 360 NX3 M6 WM OD IISX"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "blueplanet 360 NX3 M6 WM OD IISX - S"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Building X"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Call stations"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Chargesight"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Climatix Cloud IC"
+        },
+        {
+          "vendor": "Siemens",
+          "product": "Climatix Devices"
+        }
+      ],
+      "cves": [
+        "CVE-2026-109618",
+        "CVE-2026-109619"
+      ],
+      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
+      "cvss": 9.8,
+      "updated": "2026-12-08",
+      "epss": 0.99999,
+      "epssPercentile": 0.99999
+    },
+    {
+      "id": "ICSA-26-316-05",
+      "origin": "CISA-ICS",
+      "kind": "CISA ICS advisory",
+      "date": "2026-10-23",
+      "title": "Siemens RUGGEDCOM APE1808",
+      "summary": "Palo Alto Networks has published [1] information on vulnerabilities in PAN-OS related to PHP2Shell vulnerabilities. This advisory lists the related Siemens Industrial products affected by these vulnerabilities. Customers are advised to consult and implement the workarounds provided in Palo Alto Networks' upstream security notifications. [1] https://security.paloaltonetworks.com/CVE-2026-109618",
+      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-05",
+      "sourceName": "CISA ICS Advisory",
+      "tags": [
+        "CISA ICS",
+        "CSAF"
+      ],
+      "products": [
+        {
+          "vendor": "Siemens",
+          "product": "RUGGEDCOM APE1808"
+        }
+      ],
+      "cves": [
+        "CVE-2026-109618",
+        "CVE-2026-109619"
+      ],
+      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
+      "cvss": 9.8,
+      "updated": "2026-12-08",
+      "epss": 0.99999,
+      "epssPercentile": 0.99999
+    },
     {
       "id": "ICSA-26-335-01",
       "origin": "CISA-ICS",
@@ -106,7 +775,7 @@
       "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
       "cvss": 8.8,
       "epss": 0.00763,
-      "epssPercentile": 0.56837
+      "epssPercentile": 0.56853
     },
     {
       "id": "ICSA-26-288-02",
@@ -140,7 +809,7 @@
       "cvss": 9.8,
       "updated": "2026-11-30",
       "epss": 0.0037,
-      "epssPercentile": 0.32969
+      "epssPercentile": 0.32924
     },
     {
       "id": "ICSA-26-106-02",
@@ -176,7 +845,7 @@
       "cvss": 9.1,
       "updated": "2026-11-30",
       "epss": 0.00467,
-      "epssPercentile": 0.42184
+      "epssPercentile": 0.42151
     },
     {
       "id": "ICSA-26-099-02",
@@ -216,7 +885,7 @@
       "cvss": 8.6,
       "updated": "2026-11-30",
       "epss": 0.0051,
-      "epssPercentile": 0.45099
+      "epssPercentile": 0.45076
     },
     {
       "id": "KEV-CVE-2025-41450",
@@ -247,7 +916,7 @@
         "ICSA-25-140-03"
       ],
       "epss": 0.05092,
-      "epssPercentile": 0.92608
+      "epssPercentile": 0.92615
     },
     {
       "id": "ICSA-26-328-03",
@@ -274,7 +943,7 @@
       "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
       "cvss": 9.8,
       "epss": 0.0197,
-      "epssPercentile": 0.81179
+      "epssPercentile": 0.81197
     },
     {
       "id": "ICSA-26-328-01",
@@ -301,7 +970,7 @@
       "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
       "cvss": 7.8,
       "epss": 0.00306,
-      "epssPercentile": 0.25166
+      "epssPercentile": 0.25123
     },
     {
       "id": "ICSA-26-328-02",
@@ -329,7 +998,7 @@
       "cvss": 5.3,
       "updated": "2026-11-24",
       "epss": 0.00184,
-      "epssPercentile": 0.08296
+      "epssPercentile": 0.08281
     },
     {
       "id": "ICSA-26-323-03",
@@ -356,7 +1025,7 @@
       "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
       "cvss": 8.6,
       "epss": 0.00838,
-      "epssPercentile": 0.59186
+      "epssPercentile": 0.59202
     },
     {
       "id": "ICSA-26-323-02",
@@ -393,7 +1062,7 @@
       "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
       "cvss": 9.6,
       "epss": 0.01459,
-      "epssPercentile": 0.74518
+      "epssPercentile": 0.7454
     },
     {
       "id": "ICSA-26-323-01",
@@ -420,7 +1089,7 @@
       "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
       "cvss": 8.1,
       "epss": 0.00268,
-      "epssPercentile": 0.20091
+      "epssPercentile": 0.20054
     },
     {
       "id": "ICSA-25-140-03",
@@ -450,7 +1119,7 @@
       "cvss": 8.2,
       "updated": "2026-11-18",
       "epss": 0.07324,
-      "epssPercentile": 0.94563
+      "epssPercentile": 0.94568
     },
     {
       "id": "ICSA-25-079-02",
@@ -484,7 +1153,7 @@
       "cvss": 6.5,
       "updated": "2026-11-18",
       "epss": 0.00399,
-      "epssPercentile": 0.36268
+      "epssPercentile": 0.36208
     },
     {
       "id": "ICSA-24-347-09",
@@ -549,7 +1218,7 @@
       "cvss": 7.8,
       "updated": "2026-11-18",
       "epss": 0.00271,
-      "epssPercentile": 0.20553
+      "epssPercentile": 0.20513
     },
     {
       "id": "ICSA-24-347-08",
@@ -602,7 +1271,7 @@
       "cvss": 5.5,
       "updated": "2026-11-18",
       "epss": 0.00185,
-      "epssPercentile": 0.08355
+      "epssPercentile": 0.0834
     },
     {
       "id": "ICSA-24-347-03",
@@ -658,7 +1327,7 @@
       "cvss": 8.8,
       "updated": "2026-11-18",
       "epss": 0.00222,
-      "epssPercentile": 0.13589
+      "epssPercentile": 0.13558
     },
     {
       "id": "ICSA-24-347-01",
@@ -686,7 +1355,7 @@
       "cvss": 4.6,
       "updated": "2026-11-18",
       "epss": 0.00286,
-      "epssPercentile": 0.22566
+      "epssPercentile": 0.22529
     },
     {
       "id": "ICSA-25-014-02",
@@ -718,7 +1387,7 @@
       "cvss": 7.8,
       "updated": "2026-11-18",
       "epss": 0.00209,
-      "epssPercentile": 0.11673
+      "epssPercentile": 0.1165
     },
     {
       "id": "ICSA-23-222-04",
@@ -747,7 +1416,7 @@
       "cvss": 7.8,
       "updated": "2026-11-18",
       "epss": 0.0196,
-      "epssPercentile": 0.81083
+      "epssPercentile": 0.81102
     },
     {
       "id": "ICSA-23-222-03",
@@ -796,7 +1465,7 @@
       "cvss": 7.8,
       "updated": "2026-11-18",
       "epss": 0.00218,
-      "epssPercentile": 0.12971
+      "epssPercentile": 0.12941
     },
     {
       "id": "ICSA-23-143-01",
@@ -849,7 +1518,7 @@
       "cvss": 8.1,
       "updated": "2026-11-18",
       "epss": 0.03203,
-      "epssPercentile": 0.88583
+      "epssPercentile": 0.88594
     },
     {
       "id": "ICSA-23-138-03",
@@ -877,7 +1546,7 @@
       "cvss": 6.7,
       "updated": "2026-11-18",
       "epss": 0.05261,
-      "epssPercentile": 0.92793
+      "epssPercentile": 0.928
     },
     {
       "id": "ICSA-23-096-03",
@@ -907,7 +1576,7 @@
       "cvss": 7.8,
       "updated": "2026-11-18",
       "epss": 0.00318,
-      "epssPercentile": 0.2669
+      "epssPercentile": 0.26652
     },
     {
       "id": "ICSA-21-208-03",
@@ -966,7 +1635,7 @@
       "cvss": 9.8,
       "updated": "2026-11-18",
       "epss": 0.96044,
-      "epssPercentile": 0.99874
+      "epssPercentile": 0.99873
     },
     {
       "id": "ICSA-20-282-01",
@@ -998,7 +1667,7 @@
       "cvss": 7.1,
       "updated": "2026-11-18",
       "epss": 0.01131,
-      "epssPercentile": 0.67609
+      "epssPercentile": 0.67636
     },
     {
       "id": "ICSA-20-219-03",
@@ -1042,7 +1711,7 @@
       "cvss": 7.2,
       "updated": "2026-11-18",
       "epss": 0.61092,
-      "epssPercentile": 0.99181
+      "epssPercentile": 0.99182
     },
     {
       "id": "ICSA-19-155-03",
@@ -1088,7 +1757,7 @@
       "cvss": 7.2,
       "updated": "2026-11-18",
       "epss": 0.03272,
-      "epssPercentile": 0.88843
+      "epssPercentile": 0.88854
     },
     {
       "id": "ICSA-19-073-01",
@@ -1116,7 +1785,7 @@
       "cvss": 7.8,
       "updated": "2026-11-18",
       "epss": 0.01205,
-      "epssPercentile": 0.69407
+      "epssPercentile": 0.69434
     },
     {
       "id": "ICSA-19-015-01",
@@ -1154,7 +1823,7 @@
       "cvss": 7.8,
       "updated": "2026-11-18",
       "epss": 0.39487,
-      "epssPercentile": 0.98653
+      "epssPercentile": 0.98654
     },
     {
       "id": "ICSA-18-347-03",
@@ -1182,7 +1851,7 @@
       "cvss": 7.2,
       "updated": "2026-11-18",
       "epss": 0.03882,
-      "epssPercentile": 0.90576
+      "epssPercentile": 0.90587
     },
     {
       "id": "ICSA-18-289-01",
@@ -1215,7 +1884,7 @@
       "cvss": 7.8,
       "updated": "2026-11-18",
       "epss": 0.08063,
-      "epssPercentile": 0.94964
+      "epssPercentile": 0.94968
     },
     {
       "id": "ICSA-18-095-03",
@@ -1243,7 +1912,7 @@
       "cvss": 7.0,
       "updated": "2026-11-18",
       "epss": 0.00421,
-      "epssPercentile": 0.38434
+      "epssPercentile": 0.38376
     },
     {
       "id": "ICSA-17-082-01",
@@ -1271,7 +1940,7 @@
       "cvss": 5.3,
       "updated": "2026-11-18",
       "epss": 0.08462,
-      "epssPercentile": 0.95172
+      "epssPercentile": 0.95175
     },
     {
       "id": "ICSA-17-075-01",
@@ -1299,7 +1968,7 @@
       "cvss": 7.3,
       "updated": "2026-11-18",
       "epss": 0.00323,
-      "epssPercentile": 0.27313
+      "epssPercentile": 0.27272
     },
     {
       "id": "ICSA-17-045-02",
@@ -1356,1144 +2025,7 @@
       "cvss": 7.3,
       "updated": "2026-11-17",
       "epss": 0.00178,
-      "epssPercentile": 0.07674
-    },
-    {
-      "id": "ICSA-26-321-10",
-      "origin": "CISA-ICS",
-      "kind": "CISA ICS advisory",
-      "date": "2026-11-10",
-      "title": "Siemens Simcenter Femap",
-      "summary": "Simcenter Femap is affected by an out of bounds read vulnerability that could be triggered when the application reads files in X_T format. This could allow an attacker to crash the application or execute arbitrary code. Siemens has released a new version for Simcenter Femap and recommends to update to the latest version.",
-      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10",
-      "sourceName": "CISA ICS Advisory",
-      "tags": [
-        "CISA ICS",
-        "CSAF"
-      ],
-      "products": [
-        {
-          "vendor": "Siemens",
-          "product": "Simcenter Femap"
-        }
-      ],
-      "cves": [
-        "CVE-2026-64629"
-      ],
-      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
-      "cvss": 7.8,
-      "updated": "2026-11-17",
-      "epss": 0.00127,
-      "epssPercentile": 0.02469
-    },
-    {
-      "id": "ICSA-26-321-09",
-      "origin": "CISA-ICS",
-      "kind": "CISA ICS advisory",
-      "date": "2026-11-10",
-      "title": "Siemens SIMATIC WinCC",
-      "summary": "Graphics Designer of SIMATIC WinCC before V8.2 contains an implicit active content execution vulnerability upon opening files, which could allow an attacker to cause arbitrary code execution on the device. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available.",
-      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-09",
-      "sourceName": "CISA ICS Advisory",
-      "tags": [
-        "CISA ICS",
-        "CSAF"
-      ],
-      "products": [
-        {
-          "vendor": "Siemens",
-          "product": "SIMATIC WinCC V7.5"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "SIMATIC WinCC V8.0"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "SIMATIC WinCC V8.1"
-        }
-      ],
-      "cves": [
-        "CVE-2026-59082"
-      ],
-      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
-      "cvss": 7.8,
-      "updated": "2026-11-17",
-      "epss": 0.00171,
-      "epssPercentile": 0.06624
-    },
-    {
-      "id": "ICSA-26-321-08",
-      "origin": "CISA-ICS",
-      "kind": "CISA ICS advisory",
-      "date": "2026-11-10",
-      "title": "Siemens SIMATIC",
-      "summary": "The products listed below contain an authentication bypass vulnerability that could allow an on-path attacker to take over the session of a legitimate user and execute arbitrary code with the privileges of the victim user. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available.",
-      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-08",
-      "sourceName": "CISA ICS Advisory",
-      "tags": [
-        "CISA ICS",
-        "CSAF"
-      ],
-      "products": [
-        {
-          "vendor": "Siemens",
-          "product": "SIMATIC BATCH V9.1"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "SIMATIC Information Server 2020"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "SIMATIC Information Server 2022"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "SIMATIC PCS 7 V9.1"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "SIMATIC Process Historian 2020"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "SIMATIC Process Historian 2022"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "SIMATIC WinCC Runtime Professional V17"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "SIMATIC WinCC Runtime Professional V18"
-        }
-      ],
-      "cves": [
-        "CVE-2026-58114"
-      ],
-      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
-      "cvss": 7.5,
-      "updated": "2026-11-17",
-      "epss": 0.00354,
-      "epssPercentile": 0.3106
-    },
-    {
-      "id": "ICSA-26-321-07",
-      "origin": "CISA-ICS",
-      "kind": "CISA ICS advisory",
-      "date": "2026-11-10",
-      "title": "Siemens RUGGEDCOM APE1808",
-      "summary": "Fortinet has published information on a Double Free vulnerability in FortiOS. This advisory lists the related Siemens Industrial products. Siemens recommends to update Fortigate NGFW to V7.6.9 or later following the secure update recommendation procedure. Contact customer support to receive detailed information",
-      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
-      "sourceName": "CISA ICS Advisory",
-      "tags": [
-        "CISA ICS",
-        "CSAF"
-      ],
-      "products": [
-        {
-          "vendor": "Siemens",
-          "product": "RUGGEDCOM APE1808"
-        }
-      ],
-      "cves": [
-        "CVE-2026-106175"
-      ],
-      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
-      "cvss": 2.3,
-      "updated": "2026-11-17",
-      "epss": 0.00141,
-      "epssPercentile": 0.03598
-    },
-    {
-      "id": "ICSA-26-321-06",
-      "origin": "CISA-ICS",
-      "kind": "CISA ICS advisory",
-      "date": "2026-11-10",
-      "title": "Siemens ROS#",
-      "summary": "ROS# before version 2.3.1 contains a code injection vulnerability that could allow an attacker that is able to pass a crafted message definition file to the user to inject arbitrary code into the generated program. Siemens has released a new version for ROS# and recommends to update to the latest version.",
-      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-06",
-      "sourceName": "CISA ICS Advisory",
-      "tags": [
-        "CISA ICS",
-        "CSAF"
-      ],
-      "products": [
-        {
-          "vendor": "Siemens",
-          "product": "ROS#"
-        }
-      ],
-      "cves": [
-        "CVE-2026-109097"
-      ],
-      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
-      "cvss": 8.2,
-      "updated": "2026-11-17",
-      "epss": 0.00169,
-      "epssPercentile": 0.06448
-    },
-    {
-      "id": "ICSA-26-321-05",
-      "origin": "CISA-ICS",
-      "kind": "CISA ICS advisory",
-      "date": "2026-11-10",
-      "title": "Siemens Mendix Studio Pro",
-      "summary": "Mendix Studio Pro contains multiple vulnerabilities in the MCP Server, that could allow an attacker with network access to interact with the server remotely or trick a user's browser into sending unauthorized requests, potentially leading to unauthorized data access, tool execution, or system compromise. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
-      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
-      "sourceName": "CISA ICS Advisory",
-      "tags": [
-        "CISA ICS",
-        "CSAF"
-      ],
-      "products": [
-        {
-          "vendor": "Siemens",
-          "product": "Mendix Studio Pro 11"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "Mendix Studio Pro 11.12"
-        }
-      ],
-      "cves": [
-        "CVE-2026-112136",
-        "CVE-2026-112137"
-      ],
-      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
-      "cvss": 8.8,
-      "updated": "2026-11-17",
-      "epss": 0.00314,
-      "epssPercentile": 0.26196
-    },
-    {
-      "id": "ICSA-26-321-04",
-      "origin": "CISA-ICS",
-      "kind": "CISA ICS advisory",
-      "date": "2026-11-10",
-      "title": "Siemens Industrial Software Products",
-      "summary": "On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens software products.",
-      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04",
-      "sourceName": "CISA ICS Advisory",
-      "tags": [
-        "CISA ICS",
-        "CSAF"
-      ],
-      "products": [
-        {
-          "vendor": "Siemens",
-          "product": "Calibre"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "Calibre ICE"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "Capital"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "Designcenter X Essentials"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "HyperLynx"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "Innexis Architecture Native Acceleration 2026"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "Insights Hub"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "Opcenter Connect Electronics"
-        }
-      ],
-      "cves": [
-        "CVE-2026-111497"
-      ],
-      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
-      "cvss": 9.8,
-      "updated": "2026-11-17",
-      "epss": 0.99998,
-      "epssPercentile": 0.9999
-    },
-    {
-      "id": "ICSA-26-321-03",
-      "origin": "CISA-ICS",
-      "kind": "CISA ICS advisory",
-      "date": "2026-11-10",
-      "title": "Siemens Industrial Automation Software Products",
-      "summary": "On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens products.",
-      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
-      "sourceName": "CISA ICS Advisory",
-      "tags": [
-        "CISA ICS",
-        "CSAF"
-      ],
-      "products": [
-        {
-          "vendor": "Siemens",
-          "product": "COMOS Walkinside"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "gDAP (gPROMS Digital Application Platform)"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "Project Server Web Administration Tool"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "SIMATIC BRAUMAT"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "SIMATIC Profiling Tool"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "SIMATIC SISTAR"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "SIMATIC WinCC Companion"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "SIMATIC WinCC OA V3.20"
-        }
-      ],
-      "cves": [
-        "CVE-2026-111497"
-      ],
-      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
-      "cvss": 9.8,
-      "updated": "2026-11-17",
-      "epss": 0.99998,
-      "epssPercentile": 0.9999
-    },
-    {
-      "id": "ICSA-26-321-02",
-      "origin": "CISA-ICS",
-      "kind": "CISA ICS advisory",
-      "date": "2026-10-13",
-      "title": "Siemens .NET Client Library for SIMATIC S7 Webserver API",
-      "summary": ".NET Client Library for SIMATIC S7 Webserver API contains multiple vulnerabilities that could allow an attacker to obtain sensitive information or write arbitrary files outside the intended download directory. Siemens has released a new version for .NET Client Library for SIMATIC S7 Webserver API and recommends to update to the latest version.",
-      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02",
-      "sourceName": "CISA ICS Advisory",
-      "tags": [
-        "CISA ICS",
-        "CSAF"
-      ],
-      "products": [
-        {
-          "vendor": "Siemens",
-          "product": ".NET Client Library for SIMATIC S7 Webserver API"
-        }
-      ],
-      "cves": [
-        "CVE-2026-85114",
-        "CVE-2026-85115"
-      ],
-      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
-      "cvss": 7.5,
-      "updated": "2026-11-17",
-      "epss": 0.0033,
-      "epssPercentile": 0.28168
-    },
-    {
-      "id": "ICSA-26-295-11",
-      "origin": "CISA-ICS",
-      "kind": "CISA ICS advisory",
-      "date": "2026-10-13",
-      "title": "Siemens SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP",
-      "summary": "Multiple vulnerabilities have been identified in the additional GNU/Linux subsystem of the firmware version V3.1.7 for the SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP (incl. SIPLUS variant). Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available.",
-      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-11",
-      "sourceName": "CISA ICS Advisory",
-      "tags": [
-        "CISA ICS",
-        "CSAF"
-      ],
-      "products": [
-        {
-          "vendor": "Siemens",
-          "product": "SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AB0)"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AC0)"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP (6ES7518-4FX00-1AB0)"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP (6ES7518-4FX00-1AC0)"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "SIPLUS S7-1500 CPU 1518-4 PN/DP MFP (6AG1518-4AX00-4AC0)"
-        }
-      ],
-      "cves": [
-        "CVE-2021-41617",
-        "CVE-2021-4189",
-        "CVE-2023-28531",
-        "CVE-2023-51384",
-        "CVE-2023-52927",
-        "CVE-2023-53292",
-        "CVE-2024-26783",
-        "CVE-2024-27056",
-        "CVE-2024-28757",
-        "CVE-2024-28956",
-        "CVE-2024-36903",
-        "CVE-2024-36927",
-        "CVE-2024-42079",
-        "CVE-2024-46786",
-        "CVE-2024-47736",
-        "CVE-2024-47809",
-        "CVE-2024-49968",
-        "CVE-2024-49994",
-        "CVE-2024-49998",
-        "CVE-2024-50014",
-        "CVE-2024-50063",
-        "CVE-2024-50164",
-        "CVE-2024-50298",
-        "CVE-2024-53124",
-        "CVE-2024-53170",
-        "CVE-2024-54458",
-        "CVE-2024-56631",
-        "CVE-2024-56703",
-        "CVE-2024-56719",
-        "CVE-2024-57917",
-        "CVE-2024-57924",
-        "CVE-2024-57973",
-        "CVE-2024-57977",
-        "CVE-2024-57979",
-        "CVE-2024-58011",
-        "CVE-2024-58016",
-        "CVE-2024-58020",
-        "CVE-2024-58056",
-        "CVE-2024-58058",
-        "CVE-2024-58061",
-        "CVE-2024-58086",
-        "CVE-2025-15649",
-        "CVE-2025-15661",
-        "CVE-2025-21645",
-        "CVE-2025-21648",
-        "CVE-2025-21655",
-        "CVE-2025-21676",
-        "CVE-2025-21682",
-        "CVE-2025-21702",
-        "CVE-2025-21705",
-        "CVE-2025-21706",
-        "CVE-2025-21707",
-        "CVE-2025-21718",
-        "CVE-2025-21731",
-        "CVE-2025-21745",
-        "CVE-2025-21758",
-        "CVE-2025-21760",
-        "CVE-2025-21764",
-        "CVE-2025-21765",
-        "CVE-2025-21780",
-        "CVE-2025-21795",
-        "CVE-2025-21796",
-        "CVE-2025-21802",
-        "CVE-2025-21814",
-        "CVE-2025-21846",
-        "CVE-2025-21853",
-        "CVE-2025-21861",
-        "CVE-2025-21863",
-        "CVE-2025-21864",
-        "CVE-2025-21867",
-        "CVE-2025-21875",
-        "CVE-2025-21887",
-        "CVE-2025-21913",
-        "CVE-2025-21919",
-        "CVE-2025-21925",
-        "CVE-2025-21926",
-        "CVE-2025-21938",
-        "CVE-2025-21959",
-        "CVE-2025-21999",
-        "CVE-2025-22005",
-        "CVE-2025-22015",
-        "CVE-2025-22055",
-        "CVE-2025-22056",
-        "CVE-2025-22060",
-        "CVE-2025-22083",
-        "CVE-2025-22090",
-        "CVE-2025-22095",
-        "CVE-2025-22107",
-        "CVE-2025-22111",
-        "CVE-2025-22121",
-        "CVE-2025-23136",
-        "CVE-2025-23143",
-        "CVE-2025-37785",
-        "CVE-2025-37909",
-        "CVE-2025-37917",
-        "CVE-2025-37945",
-        "CVE-2025-37959",
-        "CVE-2025-37964",
-        "CVE-2025-37972",
-        "CVE-2025-37980",
-        "CVE-2025-38125",
-        "CVE-2025-38162",
-        "CVE-2025-38192",
-        "CVE-2025-38201",
-        "CVE-2025-38232",
-        "CVE-2025-38322",
-        "CVE-2025-38591",
-        "CVE-2025-38614",
-        "CVE-2025-38681",
-        "CVE-2025-38704",
-        "CVE-2025-38721",
-        "CVE-2025-38725",
-        "CVE-2025-38727",
-        "CVE-2025-38732",
-        "CVE-2025-38736",
-        "CVE-2025-39681",
-        "CVE-2025-39691",
-        "CVE-2025-39721",
-        "CVE-2025-39748",
-        "CVE-2025-39756",
-        "CVE-2025-39764",
-        "CVE-2025-39770",
-        "CVE-2025-39773",
-        "CVE-2025-39782",
-        "CVE-2025-39795",
-        "CVE-2025-39826",
-        "CVE-2025-39827",
-        "CVE-2025-39845",
-        "CVE-2025-39866",
-        "CVE-2025-39871",
-        "CVE-2025-39931",
-        "CVE-2025-39953",
-        "CVE-2025-39955",
-        "CVE-2025-39964",
-        "CVE-2025-39977",
-        "CVE-2025-39978",
-        "CVE-2025-39980",
-        "CVE-2025-40022",
-        "CVE-2025-40070",
-        "CVE-2025-40078",
-        "CVE-2025-40080",
-        "CVE-2025-40105",
-        "CVE-2025-40135",
-        "CVE-2025-40149",
-        "CVE-2025-40196",
-        "CVE-2025-40219",
-        "CVE-2025-40261",
-        "CVE-2025-40300",
-        "CVE-2025-59375",
-        "CVE-2025-61984",
-        "CVE-2025-61985",
-        "CVE-2025-68206",
-        "CVE-2025-68261",
-        "CVE-2025-68264",
-        "CVE-2025-68265",
-        "CVE-2025-68266",
-        "CVE-2025-68291",
-        "CVE-2025-68337",
-        "CVE-2025-68349",
-        "CVE-2025-68363",
-        "CVE-2025-68371",
-        "CVE-2025-68724",
-        "CVE-2025-68725",
-        "CVE-2025-68742",
-        "CVE-2025-68764",
-        "CVE-2025-68773",
-        "CVE-2025-68776",
-        "CVE-2025-68782",
-        "CVE-2025-68787",
-        "CVE-2025-68788",
-        "CVE-2025-68798",
-        "CVE-2025-68803",
-        "CVE-2025-68814",
-        "CVE-2025-68816",
-        "CVE-2025-68818",
-        "CVE-2025-68820",
-        "CVE-2025-69534",
-        "CVE-2025-71064",
-        "CVE-2025-71075",
-        "CVE-2025-71079",
-        "CVE-2025-71085",
-        "CVE-2025-71086",
-        "CVE-2025-71088",
-        "CVE-2025-71095",
-        "CVE-2025-71097",
-        "CVE-2025-71098",
-        "CVE-2025-71104",
-        "CVE-2025-71112",
-        "CVE-2025-71113",
-        "CVE-2025-71114",
-        "CVE-2025-71120",
-        "CVE-2025-71123",
-        "CVE-2025-71131",
-        "CVE-2025-71161",
-        "CVE-2025-71162",
-        "CVE-2025-71163",
-        "CVE-2025-71185",
-        "CVE-2025-71186",
-        "CVE-2025-71189",
-        "CVE-2025-71190",
-        "CVE-2025-71191",
-        "CVE-2025-71197",
-        "CVE-2025-71221",
-        "CVE-2025-71265",
-        "CVE-2025-71266",
-        "CVE-2025-71267",
-        "CVE-2026-102633",
-        "CVE-2026-12087",
-        "CVE-2026-13221",
-        "CVE-2026-1502",
-        "CVE-2026-15308",
-        "CVE-2026-15310",
-        "CVE-2026-15806",
-        "CVE-2026-17084",
-        "CVE-2026-18503",
-        "CVE-2026-19445",
-        "CVE-2026-19487",
-        "CVE-2026-19553",
-        "CVE-2026-22977",
-        "CVE-2026-22979",
-        "CVE-2026-22980",
-        "CVE-2026-22982",
-        "CVE-2026-22992",
-        "CVE-2026-22994",
-        "CVE-2026-23003",
-        "CVE-2026-23005",
-        "CVE-2026-23010",
-        "CVE-2026-23011",
-        "CVE-2026-23019",
-        "CVE-2026-23026",
-        "CVE-2026-23038",
-        "CVE-2026-23054",
-        "CVE-2026-23060",
-        "CVE-2026-23083",
-        "CVE-2026-23084",
-        "CVE-2026-23086",
-        "CVE-2026-23087",
-        "CVE-2026-23095",
-        "CVE-2026-23100",
-        "CVE-2026-23103",
-        "CVE-2026-23110",
-        "CVE-2026-23111",
-        "CVE-2026-23113",
-        "CVE-2026-23154",
-        "CVE-2026-23204",
-        "CVE-2026-23231",
-        "CVE-2026-23242",
-        "CVE-2026-23243",
-        "CVE-2026-23245",
-        "CVE-2026-23255",
-        "CVE-2026-23270",
-        "CVE-2026-23271",
-        "CVE-2026-23273",
-        "CVE-2026-23274",
-        "CVE-2026-23277",
-        "CVE-2026-23284",
-        "CVE-2026-23287",
-        "CVE-2026-23290",
-        "CVE-2026-23293",
-        "CVE-2026-23300",
-        "CVE-2026-23304",
-        "CVE-2026-23319",
-        "CVE-2026-23321",
-        "CVE-2026-23335",
-        "CVE-2026-23340",
-        "CVE-2026-23343",
-        "CVE-2026-23351",
-        "CVE-2026-23359",
-        "CVE-2026-23365",
-        "CVE-2026-23368",
-        "CVE-2026-23370",
-        "CVE-2026-23378",
-        "CVE-2026-23379",
-        "CVE-2026-23381",
-        "CVE-2026-23391",
-        "CVE-2026-23392",
-        "CVE-2026-23397",
-        "CVE-2026-23398",
-        "CVE-2026-23399",
-        "CVE-2026-23414",
-        "CVE-2026-23422",
-        "CVE-2026-23434",
-        "CVE-2026-23438",
-        "CVE-2026-23439",
-        "CVE-2026-23446",
-        "CVE-2026-23449",
-        "CVE-2026-23450",
-        "CVE-2026-23452",
-        "CVE-2026-23454",
-        "CVE-2026-23455",
-        "CVE-2026-23456",
-        "CVE-2026-23457",
-        "CVE-2026-23458",
-        "CVE-2026-23463",
-        "CVE-2026-23474",
-        "CVE-2026-23475",
-        "CVE-2026-24515",
-        "CVE-2026-25210",
-        "CVE-2026-27135",
-        "CVE-2026-31389",
-        "CVE-2026-31391",
-        "CVE-2026-31396",
-        "CVE-2026-31402",
-        "CVE-2026-31403",
-        "CVE-2026-31411",
-        "CVE-2026-31414",
-        "CVE-2026-31415",
-        "CVE-2026-31416",
-        "CVE-2026-31417",
-        "CVE-2026-31418",
-        "CVE-2026-31421",
-        "CVE-2026-31422",
-        "CVE-2026-31423",
-        "CVE-2026-31424",
-        "CVE-2026-31427",
-        "CVE-2026-31428",
-        "CVE-2026-31441",
-        "CVE-2026-31446",
-        "CVE-2026-31447",
-        "CVE-2026-31448",
-        "CVE-2026-31449",
-        "CVE-2026-31450",
-        "CVE-2026-31452",
-        "CVE-2026-31466",
-        "CVE-2026-31469",
-        "CVE-2026-31485",
-        "CVE-2026-31494",
-        "CVE-2026-31495",
-        "CVE-2026-31496",
-        "CVE-2026-31503",
-        "CVE-2026-31504",
-        "CVE-2026-31507",
-        "CVE-2026-31508",
-        "CVE-2026-31515",
-        "CVE-2026-31518",
-        "CVE-2026-31521",
-        "CVE-2026-31533",
-        "CVE-2026-31546",
-        "CVE-2026-31555",
-        "CVE-2026-31563",
-        "CVE-2026-31565",
-        "CVE-2026-31628",
-        "CVE-2026-31634",
-        "CVE-2026-31649",
-        "CVE-2026-31651",
-        "CVE-2026-31658",
-        "CVE-2026-31664",
-        "CVE-2026-31665",
-        "CVE-2026-31669",
-        "CVE-2026-31670",
-        "CVE-2026-31671",
-        "CVE-2026-31674",
-        "CVE-2026-31680",
-        "CVE-2026-31681",
-        "CVE-2026-31682",
-        "CVE-2026-31700",
-        "CVE-2026-31737",
-        "CVE-2026-31752",
-        "CVE-2026-31761",
-        "CVE-2026-31768",
-        "CVE-2026-3276",
-        "CVE-2026-32776",
-        "CVE-2026-32777",
-        "CVE-2026-32778",
-        "CVE-2026-3497",
-        "CVE-2026-35189",
-        "CVE-2026-40355",
-        "CVE-2026-41989",
-        "CVE-2026-42496",
-        "CVE-2026-42497",
-        "CVE-2026-43011",
-        "CVE-2026-43024",
-        "CVE-2026-43025",
-        "CVE-2026-43026",
-        "CVE-2026-43027",
-        "CVE-2026-43028",
-        "CVE-2026-43030",
-        "CVE-2026-43033",
-        "CVE-2026-43035",
-        "CVE-2026-43038",
-        "CVE-2026-43040",
-        "CVE-2026-43057",
-        "CVE-2026-43071",
-        "CVE-2026-43085",
-        "CVE-2026-43089",
-        "CVE-2026-43116",
-        "CVE-2026-43216",
-        "CVE-2026-43303",
-        "CVE-2026-43492",
-        "CVE-2026-43499",
-        "CVE-2026-43501",
-        "CVE-2026-45186",
-        "CVE-2026-45841",
-        "CVE-2026-46015",
-        "CVE-2026-46021",
-        "CVE-2026-46033",
-        "CVE-2026-46037",
-        "CVE-2026-46040",
-        "CVE-2026-46046",
-        "CVE-2026-46086",
-        "CVE-2026-46101",
-        "CVE-2026-46116",
-        "CVE-2026-46132",
-        "CVE-2026-46172",
-        "CVE-2026-46173",
-        "CVE-2026-46174",
-        "CVE-2026-46193",
-        "CVE-2026-46303",
-        "CVE-2026-46306",
-        "CVE-2026-46323",
-        "CVE-2026-46333",
-        "CVE-2026-48959",
-        "CVE-2026-48962",
-        "CVE-2026-50219",
-        "CVE-2026-52910",
-        "CVE-2026-52912",
-        "CVE-2026-52930",
-        "CVE-2026-52933",
-        "CVE-2026-52942",
-        "CVE-2026-52943",
-        "CVE-2026-52946",
-        "CVE-2026-52970",
-        "CVE-2026-52986",
-        "CVE-2026-52998",
-        "CVE-2026-52999",
-        "CVE-2026-53001",
-        "CVE-2026-53002",
-        "CVE-2026-53006",
-        "CVE-2026-53012",
-        "CVE-2026-53050",
-        "CVE-2026-53134",
-        "CVE-2026-53218",
-        "CVE-2026-53219",
-        "CVE-2026-53223",
-        "CVE-2026-53236",
-        "CVE-2026-53239",
-        "CVE-2026-53249",
-        "CVE-2026-53268",
-        "CVE-2026-53269",
-        "CVE-2026-53275",
-        "CVE-2026-53295",
-        "CVE-2026-53352",
-        "CVE-2026-53400",
-        "CVE-2026-54872",
-        "CVE-2026-56131",
-        "CVE-2026-56132",
-        "CVE-2026-56403",
-        "CVE-2026-56404",
-        "CVE-2026-56405",
-        "CVE-2026-56406",
-        "CVE-2026-56407",
-        "CVE-2026-56408",
-        "CVE-2026-56409",
-        "CVE-2026-56410",
-        "CVE-2026-56411",
-        "CVE-2026-56412",
-        "CVE-2026-57432",
-        "CVE-2026-57433",
-        "CVE-2026-58051",
-        "CVE-2026-6019",
-        "CVE-2026-63810",
-        "CVE-2026-64279",
-        "CVE-2026-64317",
-        "CVE-2026-64370",
-        "CVE-2026-64371",
-        "CVE-2026-64375",
-        "CVE-2026-64411",
-        "CVE-2026-64412",
-        "CVE-2026-64413",
-        "CVE-2026-64422",
-        "CVE-2026-64423",
-        "CVE-2026-64425",
-        "CVE-2026-64538",
-        "CVE-2026-64545",
-        "CVE-2026-64552",
-        "CVE-2026-64560",
-        "CVE-2026-66032",
-        "CVE-2026-66034",
-        "CVE-2026-66046",
-        "CVE-2026-7010",
-        "CVE-2026-7017",
-        "CVE-2026-72522",
-        "CVE-2026-75805",
-        "CVE-2026-75806",
-        "CVE-2026-7598",
-        "CVE-2026-76957",
-        "CVE-2026-77214",
-        "CVE-2026-77696",
-        "CVE-2026-8328",
-        "CVE-2026-8376",
-        "CVE-2026-84782",
-        "CVE-2026-93990",
-        "CVE-2026-9669"
-      ],
-      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
-      "cvss": 10.0,
-      "updated": "2026-11-17",
-      "epss": 0.4122,
-      "epssPercentile": 0.98703
-    },
-    {
-      "id": "ICSA-26-225-06",
-      "origin": "CISA-ICS",
-      "kind": "CISA ICS advisory",
-      "date": "2026-08-11",
-      "title": "Siemens RUGGEDCOM APE1808",
-      "summary": "Fortinet has published information on vulnerabilities in FortiOS. This advisory lists the related Siemens Industrial products. Siemens recommends to contact customer support for additional information, and follow Fortinet advisory for workarounds and mitigation measures.",
-      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-225-06",
-      "sourceName": "CISA ICS Advisory",
-      "tags": [
-        "CISA ICS",
-        "CSAF"
-      ],
-      "products": [
-        {
-          "vendor": "Siemens",
-          "product": "RUGGEDCOM APE1808"
-        }
-      ],
-      "cves": [
-        "CVE-2026-106174",
-        "CVE-2026-23573",
-        "CVE-2026-59839",
-        "CVE-2026-71407",
-        "CVE-2026-71408",
-        "CVE-2026-84393"
-      ],
-      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
-      "cvss": 8.1,
-      "updated": "2026-11-17",
-      "epss": 0.00893,
-      "epssPercentile": 0.60823
-    },
-    {
-      "id": "ICSA-26-202-02",
-      "origin": "CISA-ICS",
-      "kind": "CISA ICS advisory",
-      "date": "2026-07-14",
-      "title": "Siemens RUGGEDCOM APE1808 with Palo Alto Networks Virtual NGFW",
-      "summary": "Palo Alto Networks has published [1] information on vulnerabilities in PAN-OS. This advisory lists the related Siemens Industrial products affected by these vulnerabilities. Customers are advised to consult and implement the workarounds provided in Palo Alto Networks' upstream security notifications. [1] https://security.paloaltonetworks.com/",
-      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-202-02",
-      "sourceName": "CISA ICS Advisory",
-      "tags": [
-        "CISA ICS",
-        "CSAF"
-      ],
-      "products": [
-        {
-          "vendor": "Siemens",
-          "product": "RUGGEDCOM APE1808"
-        }
-      ],
-      "cves": [
-        "CVE-2026-0266",
-        "CVE-2026-0272",
-        "CVE-2026-0273",
-        "CVE-2026-0279",
-        "CVE-2026-0280",
-        "CVE-2026-0281",
-        "CVE-2026-0282",
-        "CVE-2026-0283",
-        "CVE-2026-0284",
-        "CVE-2026-0285",
-        "CVE-2026-0286",
-        "CVE-2026-0287",
-        "CVE-2026-0288",
-        "CVE-2026-0308",
-        "CVE-2026-0309",
-        "CVE-2026-0310",
-        "CVE-2026-0316",
-        "CVE-2026-0317",
-        "CVE-2026-0318",
-        "CVE-2026-0319",
-        "CVE-2026-0320",
-        "CVE-2026-0321",
-        "CVE-2026-0322"
-      ],
-      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
-      "cvss": 10.0,
-      "updated": "2026-11-17",
-      "epss": 0.02365,
-      "epssPercentile": 0.84391
-    },
-    {
-      "id": "ICSA-26-174-03",
-      "origin": "CISA-ICS",
-      "kind": "CISA ICS advisory",
-      "date": "2026-06-09",
-      "title": "Siemens Products using OpenSSL",
-      "summary": "OpenSSL has published a stack based buffer overflow vulnerability that allows a remote attacker to cause a denial of service (DoS) or potentially allow for remote code execution. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available.",
-      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-174-03",
-      "sourceName": "CISA ICS Advisory",
-      "tags": [
-        "CISA ICS",
-        "CSAF"
-      ],
-      "products": [
-        {
-          "vendor": "Siemens",
-          "product": "AI Lightweight Inference Server"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "Connector for Azure"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "Databus"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "HiMed Cockpit"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "RUGGEDCOM RM1224 LTE(4G) EU (6GK6108-4AM00-2BA2)"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "RUGGEDCOM RM1224 LTE(4G) NAM (6GK6108-4AM00-2DA2)"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "RUGGEDCOM ROX MX5000"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "RUGGEDCOM ROX MX5000RE"
-        }
-      ],
-      "cves": [
-        "CVE-2025-15467"
-      ],
-      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
-      "cvss": 8.8,
-      "updated": "2026-11-17",
-      "epss": 0.74793,
-      "epssPercentile": 0.99512
-    },
-    {
-      "id": "ICSA-26-134-06",
-      "origin": "CISA-ICS",
-      "kind": "CISA ICS advisory",
-      "date": "2026-05-12",
-      "title": "Siemens Industrial Devices",
-      "summary": "Multiple industrial devices contain a vulnerability that could allow an attacker to cause a denial of service condition. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends specific countermeasures for products where fixes are not, or not yet available.",
-      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-134-06",
-      "sourceName": "CISA ICS Advisory",
-      "tags": [
-        "CISA ICS",
-        "CSAF"
-      ],
-      "products": [
-        {
-          "vendor": "Siemens",
-          "product": "IE/PB LINK HA (6GK1411-5BB00)"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "IE/PB link PN IO (6GK1411-5AB10)"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "RUGGEDCOM RM1224 LTE(4G) EU (6GK6108-4AM00-2BA2)"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "RUGGEDCOM RM1224 LTE(4G) NAM (6GK6108-4AM00-2DA2)"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "SCALANCE M804PB (6GK5804-0AP00-2AA2)"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "SCALANCE M812-1 ADSL-Router (6GK5812-1AA00-2AA2)"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "SCALANCE M812-1 ADSL-Router (6GK5812-1BA00-2AA2)"
-        },
-        {
-          "vendor": "Siemens",
-          "product": "SCALANCE M816-1 ADSL-Router (6GK5816-1AA00-2AA2)"
-        }
-      ],
-      "cves": [
-        "CVE-2025-40833"
-      ],
-      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
-      "cvss": 7.5,
-      "updated": "2026-11-17",
-      "epss": 0.00411,
-      "epssPercentile": 0.37474
-    },
-    {
-      "id": "ICSA-26-078-05",
-      "origin": "CISA-ICS",
-      "kind": "CISA ICS advisory",
-      "date": "2026-03-10",
-      "title": "Mitsubishi Electric CNC Series (Update B)",
-      "summary": "Successful exploitation of this vulnerability could allow a remote attacker to cause an out-of-bounds read, resulting in a denial-of-service condition in the affected products.",
-      "source": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-078-05",
-      "sourceName": "CISA ICS Advisory",
-      "tags": [
-        "CISA ICS",
-        "CSAF"
-      ],
-      "products": [
-        {
-          "vendor": "Mitsubishi Electric",
-          "product": "Mitsubishi Electric M800VW (BND-2051W000)"
-        },
-        {
-          "vendor": "Mitsubishi Electric",
-          "product": "Mitsubishi Electric M800VS (BND-2052W000)"
-        },
-        {
-          "vendor": "Mitsubishi Electric",
-          "product": "Mitsubishi Electric M80V (BND-2053W000)"
-        },
-        {
-          "vendor": "Mitsubishi Electric",
-          "product": "Mitsubishi Electric M80VW (BND-2054W000)"
-        },
-        {
-          "vendor": "Mitsubishi Electric",
-          "product": "Mitsubishi Electric M800W (BND-2005W000)"
-        },
-        {
-          "vendor": "Mitsubishi Electric",
-          "product": "Mitsubishi Electric M800S (BND-2006W000)"
-        },
-        {
-          "vendor": "Mitsubishi Electric",
-          "product": "Mitsubishi Electric M80 (BND-2007W000)"
-        },
-        {
-          "vendor": "Mitsubishi Electric",
-          "product": "Mitsubishi Electric M80W (BND-2008W000)"
-        }
-      ],
-      "cves": [
-        "CVE-2025-2399"
-      ],
-      "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
-      "cvss": 5.9,
-      "updated": "2026-11-17",
-      "epss": 0.00619,
-      "epssPercentile": 0.51192
+      "epssPercentile": 0.07664
     },
     {
       "id": "KEV-CVE-2026-111497",
@@ -2521,19 +2053,21 @@
       "dueDate": "2026-11-10",
       "relevance": "Known exploitation; CVE appears in the current CISA ICS advisory corpus; maritime deployment not asserted",
       "relatedIcs": [
-        "ICSA-26-321-03",
-        "ICSA-26-321-04"
+        "ICSA-26-316-02",
+        "ICSA-26-316-03",
+        "ICSA-26-316-04",
+        "ICSA-26-321-03"
       ],
       "epss": 0.99998,
       "epssPercentile": 0.9999
     },
     {
-      "id": "KEV-CVE-2026-0322",
+      "id": "KEV-CVE-2026-109619",
       "origin": "CISA-KEV",
       "kind": "Known exploited vulnerability",
-      "date": "2026-10-14",
-      "title": "CVE-2026-0322 — Palo Alto Networks PAN-OS is in CISA KEV",
-      "summary": "Palo Alto Networks PAN-OS contains a code injection vulnerability that could allow an authenticated attacker with network access to execute arbitrary code with root privileges on the firewall.",
+      "date": "2026-10-26",
+      "title": "CVE-2026-109619 — PHP Group PHP is in CISA KEV",
+      "summary": "PHP contains a stale internal request-state vulnerability that allows for unauthenticated remote code execution.",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "sourceName": "CISA Known Exploited Vulnerabilities",
       "tags": [
@@ -2542,29 +2076,30 @@
       ],
       "products": [
         {
-          "vendor": "Palo Alto Networks",
-          "product": "PAN-OS"
+          "vendor": "PHP Group",
+          "product": "PHP"
         }
       ],
       "cves": [
-        "CVE-2026-0322"
+        "CVE-2026-109619"
       ],
       "kev": true,
-      "dueDate": "2026-10-17",
+      "dueDate": "2026-10-29",
       "relevance": "Known exploitation; CVE appears in the current CISA ICS advisory corpus; maritime deployment not asserted",
       "relatedIcs": [
-        "ICSA-26-202-02"
+        "ICSA-26-316-01",
+        "ICSA-26-316-05"
       ],
-      "epss": 0.02365,
-      "epssPercentile": 0.84391
+      "epss": 0.99999,
+      "epssPercentile": 1.0
     },
     {
-      "id": "KEV-CVE-2025-39964",
+      "id": "KEV-CVE-2026-109618",
       "origin": "CISA-KEV",
       "kind": "Known exploited vulnerability",
-      "date": "2026-09-18",
-      "title": "CVE-2025-39964 — Linux Kernel is in CISA KEV",
-      "summary": "Linux Kernel contains a race condition vulnerability which allows concurrent writes to the same AF_ALG socket causing data to be unpredictably interleaved and creating inconsistencies in the socket's internal state.",
+      "date": "2026-10-26",
+      "title": "CVE-2026-109618 — PHP Group PHP is in CISA KEV",
+      "summary": "PHP contains an out-of-memory corruption vulnerability that allows for unauthenticated remote code execution.",
       "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "sourceName": "CISA Known Exploited Vulnerabilities",
       "tags": [
@@ -2573,21 +2108,22 @@
       ],
       "products": [
         {
-          "vendor": "Linux",
-          "product": "Kernel"
+          "vendor": "PHP Group",
+          "product": "PHP"
         }
       ],
       "cves": [
-        "CVE-2025-39964"
+        "CVE-2026-109618"
       ],
       "kev": true,
-      "dueDate": "2026-09-21",
+      "dueDate": "2026-10-29",
       "relevance": "Known exploitation; CVE appears in the current CISA ICS advisory corpus; maritime deployment not asserted",
       "relatedIcs": [
-        "ICSA-26-295-11"
+        "ICSA-26-316-01",
+        "ICSA-26-316-05"
       ],
-      "epss": 0.01597,
-      "epssPercentile": 0.76662
+      "epss": 0.99999,
+      "epssPercentile": 0.99999
     },
     {
       "id": "USCG-2026-07-22-SUBPARTF-WAIVERS",
@@ -2692,7 +2228,7 @@
       ],
       "relevance": "Common industrial control technology; maritime deployment not asserted",
       "epss": 0.74793,
-      "epssPercentile": 0.99512
+      "epssPercentile": 0.99513
     },
     {
       "id": "KEV-CVE-2021-26828",
@@ -2719,7 +2255,7 @@
       "dueDate": "2025-12-24",
       "relevance": "Known exploitation plus explicit OT product criteria; maritime deployment not asserted",
       "epss": 0.39356,
-      "epssPercentile": 0.98648
+      "epssPercentile": 0.98649
     },
     {
       "id": "KEV-CVE-2021-26829",
@@ -2746,7 +2282,7 @@
       "dueDate": "2025-12-19",
       "relevance": "Known exploitation plus explicit OT product criteria; maritime deployment not asserted",
       "epss": 0.47836,
-      "epssPercentile": 0.98885
+      "epssPercentile": 0.98886
     },
     {
       "id": "KEV-CVE-2023-6448",
@@ -2773,7 +2309,7 @@
       "dueDate": "2023-12-18",
       "relevance": "Known exploitation plus explicit OT product criteria; maritime deployment not asserted",
       "epss": 0.02593,
-      "epssPercentile": 0.85868
+      "epssPercentile": 0.85882
     },
     {
       "id": "KEV-CVE-2022-29303",
@@ -2827,7 +2363,7 @@
       "dueDate": "2022-05-06",
       "relevance": "Known exploitation plus explicit OT product criteria; maritime deployment not asserted",
       "epss": 0.31167,
-      "epssPercentile": 0.98316
+      "epssPercentile": 0.98317
     },
     {
       "id": "KEV-CVE-2016-8562",
@@ -2854,7 +2390,7 @@
       "dueDate": "2022-03-24",
       "relevance": "Known exploitation plus explicit OT product criteria; maritime deployment not asserted",
       "epss": 0.0361,
-      "epssPercentile": 0.8987
+      "epssPercentile": 0.8988
     },
     {
       "id": "SCHNEIDER-SEVD-2020-080-01",
@@ -2882,7 +2418,7 @@
       ],
       "relevance": "Common industrial control technology; maritime deployment not asserted",
       "epss": 0.01581,
-      "epssPercentile": 0.76445
+      "epssPercentile": 0.76464
     }
   ]
 }
