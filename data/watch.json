@@ -4,15 +4,15 @@
     "selectorVersion": "ot-relevance/v2.1",
     "acquisitionVersion": "cisa-ics-csaf/v1.1",
     "presentationVersion": "watch-ui/v1.1",
-    "generatedAt": "2026-12-22T07:35:35Z",
-    "dataAsOf": "2026-12-22T07:35:35Z",
+    "generatedAt": "2026-12-22T19:55:43Z",
+    "dataAsOf": "2026-12-22T19:55:43Z",
     "health": "HEALTHY",
     "sources": {
       "curated": {
         "status": "healthy",
         "mode": "local-registry",
-        "checkedAt": "2026-12-22T07:35:35Z",
-        "lastSuccess": "2026-12-22T07:35:35Z",
+        "checkedAt": "2026-12-22T19:55:43Z",
+        "lastSuccess": "2026-12-22T19:55:43Z",
         "recordCount": 6,
         "error": "",
         "note": "Local curated registry loaded; individual records retain their own source dates"
@@ -20,8 +20,8 @@
       "cisaIcs": {
         "status": "healthy",
         "mode": "live-acquisition",
-        "checkedAt": "2026-12-22T07:35:35Z",
-        "lastSuccess": "2026-12-22T07:35:35Z",
+        "checkedAt": "2026-12-22T19:55:43Z",
+        "lastSuccess": "2026-12-22T19:55:43Z",
         "recordCount": 50,
         "error": "",
         "note": "CISA official OT TLP:WHITE CSAF ROLIE feed (cisagov/CSAF)",
@@ -31,8 +31,8 @@
       "cisaKev": {
         "status": "healthy",
         "mode": "live-acquisition",
-        "checkedAt": "2026-12-22T07:35:35Z",
-        "lastSuccess": "2026-12-22T07:35:35Z",
+        "checkedAt": "2026-12-22T19:55:43Z",
+        "lastSuccess": "2026-12-22T19:55:43Z",
         "recordCount": 16,
         "error": "",
         "note": "Token-aware OT selector v2.1; ICS-linked CVEs labeled explicitly"
@@ -40,8 +40,8 @@
       "firstEpss": {
         "status": "healthy",
         "mode": "enrichment",
-        "checkedAt": "2026-12-22T07:35:35Z",
-        "lastSuccess": "2026-12-22T07:35:35Z",
+        "checkedAt": "2026-12-22T19:55:43Z",
+        "lastSuccess": "2026-12-22T19:55:43Z",
         "recordCount": 1026,
         "error": "",
         "note": ""
@@ -83,7 +83,7 @@
       "cvss": 10.0,
       "updated": "2026-12-18",
       "epss": 0.00992,
-      "epssPercentile": 0.64367
+      "epssPercentile": 0.64389
     },
     {
       "id": "ICSA-26-351-08",
@@ -110,7 +110,7 @@
       "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
       "cvss": 8.8,
       "epss": 0.02178,
-      "epssPercentile": 0.83347
+      "epssPercentile": 0.83364
     },
     {
       "id": "ICSA-26-351-07",
@@ -138,7 +138,7 @@
       "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
       "cvss": 9.8,
       "epss": 0.01005,
-      "epssPercentile": 0.64769
+      "epssPercentile": 0.64792
     },
     {
       "id": "ICSA-26-351-06",
@@ -165,7 +165,7 @@
       "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
       "cvss": 10.0,
       "epss": 0.01368,
-      "epssPercentile": 0.73413
+      "epssPercentile": 0.73438
     },
     {
       "id": "ICSA-26-351-05",
@@ -192,7 +192,7 @@
       "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
       "cvss": 7.4,
       "epss": 0.01052,
-      "epssPercentile": 0.66065
+      "epssPercentile": 0.66091
     },
     {
       "id": "ICSA-26-351-04",
@@ -219,7 +219,7 @@
       "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
       "cvss": 9.8,
       "epss": 0.00913,
-      "epssPercentile": 0.61914
+      "epssPercentile": 0.61938
     },
     {
       "id": "ICSA-26-351-03",
@@ -246,7 +246,7 @@
       "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
       "cvss": 6.5,
       "epss": 0.00606,
-      "epssPercentile": 0.5062
+      "epssPercentile": 0.50607
     },
     {
       "id": "ICSA-26-351-02",
@@ -288,7 +288,7 @@
       "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
       "cvss": 9.8,
       "epss": 0.00879,
-      "epssPercentile": 0.60897
+      "epssPercentile": 0.60916
     },
     {
       "id": "ICSA-26-351-01",
@@ -315,7 +315,7 @@
       "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
       "cvss": 9.8,
       "epss": 0.00835,
-      "epssPercentile": 0.59523
+      "epssPercentile": 0.59542
     },
     {
       "id": "ICSA-26-349-02",
@@ -342,7 +342,7 @@
       "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
       "cvss": 8.8,
       "epss": 0.00336,
-      "epssPercentile": 0.28509
+      "epssPercentile": 0.28474
     },
     {
       "id": "ICSA-26-349-01",
@@ -378,7 +378,7 @@
       "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
       "cvss": 8.7,
       "epss": 0.00688,
-      "epssPercentile": 0.54478
+      "epssPercentile": 0.5447
     },
     {
       "id": "ICSA-26-349-18",
@@ -406,7 +406,7 @@
       "cvss": 3.1,
       "updated": "2026-12-15",
       "epss": 0.00193,
-      "epssPercentile": 0.08984
+      "epssPercentile": 0.08965
     },
     {
       "id": "ICSA-26-349-17",
@@ -466,7 +466,7 @@
       "cvss": 8.6,
       "updated": "2026-12-15",
       "epss": 0.0036,
-      "epssPercentile": 0.31543
+      "epssPercentile": 0.31512
     },
     {
       "id": "ICSA-26-349-16",
@@ -499,7 +499,7 @@
       "cvss": 7.8,
       "updated": "2026-12-15",
       "epss": 0.00269,
-      "epssPercentile": 0.19846
+      "epssPercentile": 0.19804
     },
     {
       "id": "ICSA-26-349-15",
@@ -556,7 +556,7 @@
       "cvss": 7.5,
       "updated": "2026-12-15",
       "epss": 0.00962,
-      "epssPercentile": 0.63419
+      "epssPercentile": 0.63443
     },
     {
       "id": "ICSA-26-349-14",
@@ -613,7 +613,7 @@
       "cvss": 6.5,
       "updated": "2026-12-15",
       "epss": 0.00556,
-      "epssPercentile": 0.47903
+      "epssPercentile": 0.47886
     },
     {
       "id": "ICSA-26-349-13",
@@ -671,7 +671,7 @@
       "cvss": 8.5,
       "updated": "2026-12-15",
       "epss": 0.00739,
-      "epssPercentile": 0.56372
+      "epssPercentile": 0.56369
     },
     {
       "id": "ICSA-26-349-12",
@@ -699,7 +699,7 @@
       "cvss": 9.8,
       "updated": "2026-12-15",
       "epss": 0.01027,
-      "epssPercentile": 0.65373
+      "epssPercentile": 0.65396
     },
     {
       "id": "ICSA-26-349-11",
@@ -760,7 +760,7 @@
       "cvss": 7.1,
       "updated": "2026-12-15",
       "epss": 0.00429,
-      "epssPercentile": 0.38822
+      "epssPercentile": 0.38793
     },
     {
       "id": "ICSA-26-349-09",
@@ -796,7 +796,7 @@
       "cvss": 8.1,
       "updated": "2026-12-15",
       "epss": 0.72739,
-      "epssPercentile": 0.99468
+      "epssPercentile": 0.99469
     },
     {
       "id": "ICSA-26-349-08",
@@ -828,7 +828,7 @@
       "cvss": 8.8,
       "updated": "2026-12-15",
       "epss": 0.0098,
-      "epssPercentile": 0.64008
+      "epssPercentile": 0.6403
     },
     {
       "id": "ICSA-26-349-07",
@@ -860,7 +860,7 @@
       "cvss": 8.8,
       "updated": "2026-12-15",
       "epss": 0.00607,
-      "epssPercentile": 0.50663
+      "epssPercentile": 0.5065
     },
     {
       "id": "ICSA-26-349-06",
@@ -893,7 +893,7 @@
       "cvss": 6.5,
       "updated": "2026-12-15",
       "epss": 0.0056,
-      "epssPercentile": 0.48078
+      "epssPercentile": 0.48063
     },
     {
       "id": "ICSA-26-349-05",
@@ -921,7 +921,7 @@
       "cvss": 7.3,
       "updated": "2026-12-15",
       "epss": 0.0016,
-      "epssPercentile": 0.05151
+      "epssPercentile": 0.05136
     },
     {
       "id": "ICSA-26-349-03",
@@ -1033,7 +1033,7 @@
       "cvss": 9.8,
       "updated": "2026-12-15",
       "epss": 0.02503,
-      "epssPercentile": 0.85586
+      "epssPercentile": 0.85602
     },
     {
       "id": "ICSA-26-321-07",
@@ -1072,7 +1072,7 @@
       "cvss": 9.8,
       "updated": "2026-12-15",
       "epss": 0.00814,
-      "epssPercentile": 0.58888
+      "epssPercentile": 0.589
     },
     {
       "id": "ICSA-26-295-18",
@@ -1110,7 +1110,7 @@
       "cvss": 7.5,
       "updated": "2026-12-15",
       "epss": 0.01239,
-      "epssPercentile": 0.70735
+      "epssPercentile": 0.70759
     },
     {
       "id": "ICSA-26-295-16",
@@ -1515,7 +1515,7 @@
       "cvss": 10.0,
       "updated": "2026-12-15",
       "epss": 0.4122,
-      "epssPercentile": 0.98732
+      "epssPercentile": 0.98734
     },
     {
       "id": "ICSA-26-295-14",
@@ -1578,7 +1578,7 @@
       "cvss": 9.6,
       "updated": "2026-12-15",
       "epss": 0.00335,
-      "epssPercentile": 0.28406
+      "epssPercentile": 0.28373
     },
     {
       "id": "ICSA-26-295-11",
@@ -2173,7 +2173,7 @@
       "cvss": 10.0,
       "updated": "2026-12-15",
       "epss": 0.4122,
-      "epssPercentile": 0.98732
+      "epssPercentile": 0.98734
     },
     {
       "id": "ICSA-26-265-04",
@@ -2285,7 +2285,7 @@
       "cvss": 4.3,
       "updated": "2026-12-15",
       "epss": 0.00167,
-      "epssPercentile": 0.05917
+      "epssPercentile": 0.05891
     },
     {
       "id": "ICSA-26-209-03",
@@ -2313,7 +2313,7 @@
       "cvss": 7.4,
       "updated": "2026-12-15",
       "epss": 0.00163,
-      "epssPercentile": 0.05407
+      "epssPercentile": 0.05391
     },
     {
       "id": "ICSA-26-202-06",
@@ -2408,7 +2408,7 @@
       "cvss": 10.0,
       "updated": "2026-12-15",
       "epss": 0.24259,
-      "epssPercentile": 0.97962
+      "epssPercentile": 0.97965
     },
     {
       "id": "ICSA-26-174-03",
@@ -2464,7 +2464,7 @@
       "cvss": 8.8,
       "updated": "2026-12-15",
       "epss": 0.74793,
-      "epssPercentile": 0.99518
+      "epssPercentile": 0.99519
     },
     {
       "id": "ICSA-26-071-04",
@@ -2520,7 +2520,7 @@
       "cvss": 9.6,
       "updated": "2026-12-15",
       "epss": 0.00558,
-      "epssPercentile": 0.48002
+      "epssPercentile": 0.47986
     },
     {
       "id": "ICSA-25-135-01",
@@ -2637,7 +2637,7 @@
       "cvss": 5.3,
       "updated": "2026-12-15",
       "epss": 0.00901,
-      "epssPercentile": 0.61518
+      "epssPercentile": 0.61539
     },
     {
       "id": "ICSA-26-344-06",
@@ -2664,7 +2664,7 @@
       "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
       "cvss": 6.5,
       "epss": 0.00361,
-      "epssPercentile": 0.31693
+      "epssPercentile": 0.31661
     },
     {
       "id": "ICSA-26-344-05",
@@ -2696,7 +2696,7 @@
       "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
       "cvss": 9.8,
       "epss": 0.03734,
-      "epssPercentile": 0.90424
+      "epssPercentile": 0.90437
     },
     {
       "id": "ICSA-26-344-04",
@@ -2726,7 +2726,7 @@
       "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
       "cvss": 9.9,
       "epss": 0.00604,
-      "epssPercentile": 0.50484
+      "epssPercentile": 0.50469
     },
     {
       "id": "ICSA-26-344-03",
@@ -2760,7 +2760,7 @@
       "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
       "cvss": 9.3,
       "epss": 0.00691,
-      "epssPercentile": 0.54598
+      "epssPercentile": 0.5459
     },
     {
       "id": "ICSA-26-344-02",
@@ -2788,7 +2788,7 @@
       "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
       "cvss": 9.1,
       "epss": 0.01256,
-      "epssPercentile": 0.7112
+      "epssPercentile": 0.71144
     },
     {
       "id": "ICSA-26-344-01",
@@ -2832,7 +2832,7 @@
       "relevance": "Official CISA ICS advisory; maritime deployment not asserted",
       "cvss": 9.8,
       "epss": 0.01175,
-      "epssPercentile": 0.69215
+      "epssPercentile": 0.69236
     },
     {
       "id": "KEV-CVE-2026-52910",
@@ -2864,7 +2864,7 @@
         "ICSA-26-295-16"
       ],
       "epss": 0.00668,
-      "epssPercentile": 0.53591
+      "epssPercentile": 0.53583
     },
     {
       "id": "ICSA-26-342-09",
@@ -2908,7 +2908,7 @@
       "cvss": 5.4,
       "updated": "2026-12-08",
       "epss": 0.00359,
-      "epssPercentile": 0.3142
+      "epssPercentile": 0.31388
     },
     {
       "id": "ICSA-26-342-08",
@@ -2944,7 +2944,7 @@
       "cvss": 8.7,
       "updated": "2026-12-08",
       "epss": 0.00385,
-      "epssPercentile": 0.34463
+      "epssPercentile": 0.34432
     },
     {
       "id": "ICSA-26-342-07",
@@ -2988,7 +2988,7 @@
       "cvss": 8.1,
       "updated": "2026-12-08",
       "epss": 0.72739,
-      "epssPercentile": 0.99468
+      "epssPercentile": 0.99469
     },
     {
       "id": "KEV-CVE-2026-111497",
@@ -3050,7 +3050,7 @@
         "ICSA-26-202-02"
       ],
       "epss": 0.02365,
-      "epssPercentile": 0.84704
+      "epssPercentile": 0.84722
     },
     {
       "id": "KEV-CVE-2025-39964",
@@ -3081,7 +3081,7 @@
         "ICSA-26-295-11"
       ],
       "epss": 0.01597,
-      "epssPercentile": 0.77108
+      "epssPercentile": 0.77131
     },
     {
       "id": "KEV-CVE-2025-25249",
@@ -3112,7 +3112,7 @@
         "ICSA-25-135-01"
       ],
       "epss": 0.04021,
-      "epssPercentile": 0.91105
+      "epssPercentile": 0.91117
     },
     {
       "id": "KEV-CVE-2026-53362",
@@ -3143,7 +3143,7 @@
         "ICSA-26-295-16"
       ],
       "epss": 0.0134,
-      "epssPercentile": 0.72857
+      "epssPercentile": 0.72879
     },
     {
       "id": "USCG-2026-07-22-SUBPARTF-WAIVERS",
@@ -3279,7 +3279,7 @@
       ],
       "relevance": "Common industrial control technology; maritime deployment not asserted",
       "epss": 0.74793,
-      "epssPercentile": 0.99518
+      "epssPercentile": 0.99519
     },
     {
       "id": "KEV-CVE-2025-59718",
@@ -3337,7 +3337,7 @@
       "dueDate": "2025-12-24",
       "relevance": "Known exploitation plus explicit OT product criteria; maritime deployment not asserted",
       "epss": 0.39356,
-      "epssPercentile": 0.98675
+      "epssPercentile": 0.98677
     },
     {
       "id": "KEV-CVE-2021-26829",
@@ -3364,7 +3364,7 @@
       "dueDate": "2025-12-19",
       "relevance": "Known exploitation plus explicit OT product criteria; maritime deployment not asserted",
       "epss": 0.47836,
-      "epssPercentile": 0.98911
+      "epssPercentile": 0.98912
     },
     {
       "id": "KEV-CVE-2025-13223",
@@ -3395,7 +3395,7 @@
         "ICSA-26-202-06"
       ],
       "epss": 0.04948,
-      "epssPercentile": 0.92583
+      "epssPercentile": 0.92593
     },
     {
       "id": "KEV-CVE-2025-10585",
@@ -3426,7 +3426,7 @@
         "ICSA-26-202-06"
       ],
       "epss": 0.09306,
-      "epssPercentile": 0.95614
+      "epssPercentile": 0.9562
     },
     {
       "id": "KEV-CVE-2023-6448",
@@ -3453,7 +3453,7 @@
       "dueDate": "2023-12-18",
       "relevance": "Known exploitation plus explicit OT product criteria; maritime deployment not asserted",
       "epss": 0.02593,
-      "epssPercentile": 0.86153
+      "epssPercentile": 0.86168
     },
     {
       "id": "KEV-CVE-2022-29303",
@@ -3507,7 +3507,7 @@
       "dueDate": "2022-05-06",
       "relevance": "Known exploitation plus explicit OT product criteria; maritime deployment not asserted",
       "epss": 0.31167,
-      "epssPercentile": 0.9835
+      "epssPercentile": 0.98352
     },
     {
       "id": "KEV-CVE-2016-8562",
@@ -3534,7 +3534,7 @@
       "dueDate": "2022-03-24",
       "relevance": "Known exploitation plus explicit OT product criteria; maritime deployment not asserted",
       "epss": 0.0361,
-      "epssPercentile": 0.90088
+      "epssPercentile": 0.901
     },
     {
       "id": "SCHNEIDER-SEVD-2020-080-01",
@@ -3562,7 +3562,7 @@
       ],
       "relevance": "Common industrial control technology; maritime deployment not asserted",
       "epss": 0.01581,
-      "epssPercentile": 0.76893
+      "epssPercentile": 0.76915
     }
   ]
 }
